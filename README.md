@@ -62,5 +62,8 @@ The Power BI dashboard presents:
 ## Limitations
 This analysis uses only 15 synthetic customer records. The findings are descriptive and should not be treated as proof of cause and effect or as validated predictions. Larger real-world datasets and further testing are needed before making business-wide decisions.
 
+## Presentation Recording
+[Watch the Executive Analytics Capstone Recording](https://drive.google.com/file/d/1N9a_ZKUon4q81xT8kAmgG-qzFNwJSZQc/view?usp=sharing)
+
 ## Conclusion
 The analysis highlights month-to-month customers as the first group to consider for a retention outreach pilot. The dashboard and recommendations provide a starting point for monitoring churn and evaluating future retention activities.
